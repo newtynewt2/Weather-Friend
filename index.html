@@ -5,6 +5,8 @@
 <form id="search"><input id="query" placeholder="Search a city or ZIP code" aria-label="Search location"><button>Search</button><button type="button" id="locate" title="Use my location">◎</button></form><p id="status">Search for a place or use your location.</p>
 <main>
 <section class="hero"><div class="line"><div><small id="place">YOUR WEATHER</small><p id="updated">Choose a location</p></div><button id="refresh">↻</button></div><div class="current"><div><strong id="temp">--°</strong><h3 id="condition">Waiting for forecast</h3><p id="feels">Feels like --°</p></div><span id="art">🌤️</span></div><div class="stats"><div>💧 <b id="humidity">--</b><small>Humidity</small></div><div>💨 <b id="wind">--</b><small>Wind</small></div><div>☔ <b id="rain">--</b><small>Rain chance</small></div><div>☀️ <b id="uv">--</b><small>UV index</small></div></div></section>
+<section class="panel narrative"><h2>Today's weather</h2><p id="todayDescription">Choose a location to get a plain-language summary of today's weather.</p></section>
+<section class="panel narrative"><h2>Upcoming weather</h2><p id="upcomingDescription">A simple summary of the days ahead will appear here.</p></section>
 <section id="alertsBox" class="panel hidden"><h2>⚠️ Weather alerts</h2><div id="alerts"></div></section>
 <section class="panel"><h2>Today's outlook</h2><div class="sun"><div>🌅 <small>Sunrise</small><b id="sunrise">--</b></div><div>🌇 <small>Sunset</small><b id="sunset">--</b></div><div>🌡️ <small>High / Low</small><b id="highlow">--</b></div></div></section>
 <section class="panel"><h2>Next 24 hours</h2><div id="hourly" class="hourly">Forecast will appear here.</div></section>
