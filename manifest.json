@@ -1,1 +1,1 @@
-{"name":"Weather Friend","short_name":"Weather","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#eef5f7","theme_color":"#eaf3f6","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{"name":"Weather Friend — Galaxy Edition","short_name":"Weather Friend","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#080d20","theme_color":"#080d20","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
